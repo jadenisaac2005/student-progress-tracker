@@ -1,0 +1,121 @@
+student,term,subject,marks
+Aarav,Unit Test 1,English,58
+Aarav,Unit Test 1,Physics,68
+Aarav,Unit Test 1,Chemistry,54
+Aarav,Unit Test 1,Maths,82
+Aarav,Unit Test 1,Computer Sci,62
+Aarav,Half Yearly,English,53
+Aarav,Half Yearly,Physics,72
+Aarav,Half Yearly,Chemistry,57
+Aarav,Half Yearly,Maths,86
+Aarav,Half Yearly,Computer Sci,63
+Aarav,Unit Test 2,English,61
+Aarav,Unit Test 2,Physics,66
+Aarav,Unit Test 2,Chemistry,50
+Aarav,Unit Test 2,Maths,89
+Aarav,Unit Test 2,Computer Sci,66
+Aarav,Pre-Board,English,52
+Aarav,Pre-Board,Physics,70
+Aarav,Pre-Board,Chemistry,56
+Aarav,Pre-Board,Maths,84
+Aarav,Pre-Board,Computer Sci,60
+Diya,Unit Test 1,English,67
+Diya,Unit Test 1,Physics,74
+Diya,Unit Test 1,Chemistry,68
+Diya,Unit Test 1,Maths,65
+Diya,Unit Test 1,Computer Sci,62
+Diya,Half Yearly,English,70
+Diya,Half Yearly,Physics,69
+Diya,Half Yearly,Chemistry,70
+Diya,Half Yearly,Maths,70
+Diya,Half Yearly,Computer Sci,57
+Diya,Unit Test 2,English,76
+Diya,Unit Test 2,Physics,69
+Diya,Unit Test 2,Chemistry,76
+Diya,Unit Test 2,Maths,64
+Diya,Unit Test 2,Computer Sci,61
+Diya,Pre-Board,English,69
+Diya,Pre-Board,Physics,76
+Diya,Pre-Board,Chemistry,73
+Diya,Pre-Board,Maths,63
+Diya,Pre-Board,Computer Sci,61
+Kabir,Unit Test 1,English,77
+Kabir,Unit Test 1,Physics,63
+Kabir,Unit Test 1,Chemistry,71
+Kabir,Unit Test 1,Maths,67
+Kabir,Unit Test 1,Computer Sci,76
+Kabir,Half Yearly,English,84
+Kabir,Half Yearly,Physics,61
+Kabir,Half Yearly,Chemistry,81
+Kabir,Half Yearly,Maths,71
+Kabir,Half Yearly,Computer Sci,83
+Kabir,Unit Test 2,English,82
+Kabir,Unit Test 2,Physics,69
+Kabir,Unit Test 2,Chemistry,89
+Kabir,Unit Test 2,Maths,75
+Kabir,Unit Test 2,Computer Sci,93
+Kabir,Pre-Board,English,92
+Kabir,Pre-Board,Physics,69
+Kabir,Pre-Board,Chemistry,94
+Kabir,Pre-Board,Maths,79
+Kabir,Pre-Board,Computer Sci,90
+Meera,Unit Test 1,English,66
+Meera,Unit Test 1,Physics,72
+Meera,Unit Test 1,Chemistry,69
+Meera,Unit Test 1,Maths,61
+Meera,Unit Test 1,Computer Sci,68
+Meera,Half Yearly,English,73
+Meera,Half Yearly,Physics,68
+Meera,Half Yearly,Chemistry,72
+Meera,Half Yearly,Maths,70
+Meera,Half Yearly,Computer Sci,75
+Meera,Unit Test 2,English,74
+Meera,Unit Test 2,Physics,79
+Meera,Unit Test 2,Chemistry,84
+Meera,Unit Test 2,Maths,69
+Meera,Unit Test 2,Computer Sci,77
+Meera,Pre-Board,English,71
+Meera,Pre-Board,Physics,75
+Meera,Pre-Board,Chemistry,79
+Meera,Pre-Board,Maths,68
+Meera,Pre-Board,Computer Sci,81
+Rohan,Unit Test 1,English,74
+Rohan,Unit Test 1,Physics,53
+Rohan,Unit Test 1,Chemistry,69
+Rohan,Unit Test 1,Maths,75
+Rohan,Unit Test 1,Computer Sci,76
+Rohan,Half Yearly,English,69
+Rohan,Half Yearly,Physics,53
+Rohan,Half Yearly,Chemistry,69
+Rohan,Half Yearly,Maths,78
+Rohan,Half Yearly,Computer Sci,76
+Rohan,Unit Test 2,English,64
+Rohan,Unit Test 2,Physics,51
+Rohan,Unit Test 2,Chemistry,66
+Rohan,Unit Test 2,Maths,74
+Rohan,Unit Test 2,Computer Sci,71
+Rohan,Pre-Board,English,61
+Rohan,Pre-Board,Physics,53
+Rohan,Pre-Board,Chemistry,70
+Rohan,Pre-Board,Maths,71
+Rohan,Pre-Board,Computer Sci,75
+Sana,Unit Test 1,English,80
+Sana,Unit Test 1,Physics,74
+Sana,Unit Test 1,Chemistry,56
+Sana,Unit Test 1,Maths,63
+Sana,Unit Test 1,Computer Sci,63
+Sana,Half Yearly,English,80
+Sana,Half Yearly,Physics,77
+Sana,Half Yearly,Chemistry,58
+Sana,Half Yearly,Maths,65
+Sana,Half Yearly,Computer Sci,70
+Sana,Unit Test 2,English,86
+Sana,Unit Test 2,Physics,92
+Sana,Unit Test 2,Chemistry,63
+Sana,Unit Test 2,Maths,64
+Sana,Unit Test 2,Computer Sci,76
+Sana,Pre-Board,English,88
+Sana,Pre-Board,Physics,91
+Sana,Pre-Board,Chemistry,70
+Sana,Pre-Board,Maths,71
+Sana,Pre-Board,Computer Sci,82

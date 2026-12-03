@@ -1,0 +1,4 @@
+__pycache__/
+marks.db
+.env
+.venv/

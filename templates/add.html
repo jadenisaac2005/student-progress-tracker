@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block title %}Add marks{% endblock %}
+{% block content %}
+<section class="card narrow">
+  <h1>Add or update marks</h1>
+  <p class="hint">Entering an exam that already exists replaces those marks.</p>
+  <form method="post">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <label>Student name
+      <input name="student" list="students" value="{{ form.get('student', '') }}" required maxlength="40">
+      <datalist id="students">{% for s in students %}<option value="{{ s }}">{% endfor %}</datalist>
+    </label>
+    <label>Exam
+      <select name="term" required>
+        <option value="">Choose…</option>
+        {% for t in terms %}<option {{ 'selected' if form.get('term') == t }}>{{ t }}</option>{% endfor %}
+      </select>
+    </label>
+    <fieldset>
+      <legend>Marks (out of 100)</legend>
+      {% for s in subjects %}
+      <label>{{ s }} <input type="number" name="{{ s }}" min="0" max="100" step="1" required value="{{ form.get(s, '') }}"></label>
+      {% endfor %}
+    </fieldset>
+    <button>Save</button>
+  </form>
+</section>
+{% endblock %}

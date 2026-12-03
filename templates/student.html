@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}{{ name }} - Progress Tracker{% endblock %}
+{% block content %}
+<h1>{{ name }}</h1>
+
+<div class="tiles">
+  {% if summary.best %}
+  <div class="tile"><span>Most improved</span><strong>{{ summary.best[0] }}</strong>
+    <em class="{{ 'up' if summary.best[1] >= 0 else 'down' }}">{{ "%+d"|format(summary.best[1]) }} marks</em></div>
+  <div class="tile"><span>Needs attention</span><strong>{{ summary.worst[0] }}</strong>
+    <em class="{{ 'up' if summary.worst[1] >= 0 else 'down' }}">{{ "%+d"|format(summary.worst[1]) }} marks</em></div>
+  {% endif %}
+  {% if summary.failed %}
+  <div class="tile warn"><span>&#9888; Below pass mark ({{ pass_mark }})</span><strong>{{ summary.failed|join(", ") }}</strong></div>
+  {% endif %}
+</div>
+
+<div class="chart-wrap"><img class="chart" src="{{ url_for('student_chart', name=name) }}"
+     alt="Line chart of {{ name }}'s marks in each subject across exams, and bar chart of change since the previous exam"></div>
+
+<section class="card">
+  <h2>Report card</h2>
+  <table>
+    <thead><tr><th>Exam</th>{% for s in subjects %}<th class="num">{{ s }}</th>{% endfor %}<th class="num">%</th><th>Grade</th></tr></thead>
+    <tbody>
+    {% for row in summary.report %}
+      <tr>
+        <td>{{ row.term }}</td>
+        {% for s in subjects %}
+          {% set m = row.marks.get(s) %}
+          <td class="num {{ 'down' if m is not none and m < pass_mark }}">{{ m if m is not none else "–" }}</td>
+        {% endfor %}
+        <td class="num"><strong>{{ row.pct }}</strong></td>
+        <td>{{ row.grade }}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</section>
+
+<div class="actions">
+  <a class="button" href="{{ url_for('add_marks', student=name) }}">Add / edit marks</a>
+  <form method="post" action="{{ url_for('delete', name=name) }}"
+        onsubmit="return confirm('Delete all of {{ name }}\'s marks?');">
+    <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+    <button class="danger">Delete student</button>
+  </form>
+</div>
+{% endblock %}
